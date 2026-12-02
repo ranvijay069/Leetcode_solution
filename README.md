@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/ranvijay069/Leetcode_solution/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/ranvijay069/Leetcode_solution/tree/master/0455-assign-cookies) |
 ## Greedy
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/ranvijay069/Leetcode_solution/tree/master/0072-edit-distance) |
+| [0125-valid-palindrome](https://github.com/ranvijay069/Leetcode_solution/tree/master/0125-valid-palindrome) |
 ## Binary Search
 |  |
 | ------- |
