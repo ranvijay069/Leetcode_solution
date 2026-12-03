@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/ranvijay069/Leetcode_solution/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ranvijay069/Leetcode_solution/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/ranvijay069/Leetcode_solution/tree/master/0200-number-of-islands) |
 | [0455-assign-cookies](https://github.com/ranvijay069/Leetcode_solution/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/ranvijay069/Leetcode_solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -75,17 +76,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/ranvijay069/Leetcode_solution/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ranvijay069/Leetcode_solution/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/ranvijay069/Leetcode_solution/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ranvijay069/Leetcode_solution/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/ranvijay069/Leetcode_solution/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ranvijay069/Leetcode_solution/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ranvijay069/Leetcode_solution/tree/master/0547-number-of-provinces) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/ranvijay069/Leetcode_solution/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
