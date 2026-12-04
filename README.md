@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ranvijay069/Leetcode_solution/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/ranvijay069/Leetcode_solution/tree/master/0152-maximum-product-subarray) |
@@ -103,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ranvijay069/Leetcode_solution/tree/master/0200-number-of-islands) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ranvijay069/Leetcode_solution/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
