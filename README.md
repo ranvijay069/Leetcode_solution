@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/ranvijay069/Leetcode_solution/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ranvijay069/Leetcode_solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ranvijay069/Leetcode_solution/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/ranvijay069/Leetcode_solution/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ranvijay069/Leetcode_solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Greedy
 |  |
 | ------- |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/ranvijay069/Leetcode_solution/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ranvijay069/Leetcode_solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Quicksort
 |  |
 | ------- |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0704-binary-search](https://github.com/ranvijay069/Leetcode_solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ranvijay069/Leetcode_solution/tree/master/0852-peak-index-in-a-mountain-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ranvijay069/Leetcode_solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Ternary Search
 |  |
 | ------- |
